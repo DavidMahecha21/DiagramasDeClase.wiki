@@ -6,5 +6,7 @@ Este es el taller de diagrama de clases
 
 | Código | Nombre |
 |--------|--------|
-| 12345  | David Mahecha |
+| 2220242008  | David Mahecha |
+| 2220242001  | Catalina Troncoso |
+| 2220242047  | Jhon Misas |
 
